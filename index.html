@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elan Drive | Airport Transfers and Chauffeur, Ikeja and Lekki</title>
+<meta name="description" content="Airport pickups, drop-offs and hourly chauffeur in Ikeja and Lekki, Lagos. Book on WhatsApp.">
+<meta name="theme-color" content="#0b0f1a">
+<meta property="og:title" content="Elan Drive | Airport Transfers and Chauffeur">
+<meta property="og:description" content="Airport pickups and hourly chauffeur in Ikeja and Lekki. Book on WhatsApp.">
+<meta property="og:image" content="img/victor-car.jpg">
+<style>
+:root{--bg:#0b0f1a;--card:#141a2b;--gold:#c9a24b;--text:#eef0f5;--mute:#9aa3b8}
+*{box-sizing:border-box}
+body{margin:0;padding-bottom:84px;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header{padding:18px 0;border-bottom:1px solid #1f2740}
+.logo{font:700 22px Georgia,"Times New Roman",serif;letter-spacing:.18em;color:var(--gold)}
+.hero{padding:20px 0 8px}
+figure{margin:0;position:relative;border-radius:18px;overflow:hidden;border:1px solid #2a3454}
+figure img{display:block;width:100%;height:auto;max-height:80vh;object-fit:cover;object-position:center 40%}
+figcaption{position:absolute;left:12px;bottom:12px;background:rgba(11,15,26,.82);color:var(--gold);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.04em}
+h1{font:400 32px/1.2 Georgia,"Times New Roman",serif;margin:22px 0 12px}
+h1 em{color:var(--gold);font-style:normal}
+p{color:var(--mute);margin:0 0 16px}
+.btn{display:inline-block;background:var(--gold);color:#111;padding:14px 24px;border-radius:10px;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.trust{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.trust li{border:1px solid #2a3454;border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text)}
+.trust li::before{content:"\2713\00a0";color:var(--gold)}
+section{padding:24px 0}
+h2{font:400 24px Georgia,"Times New Roman",serif;margin:0 0 12px}
+.card{background:var(--card);border-radius:14px;padding:16px;margin-bottom:12px}
+.card h3{margin:0 0 6px;color:var(--gold);font-size:17px}
+.card p{margin:0}
+.driver{display:flex;gap:14px;align-items:center}
+.av{flex:none;width:72px;height:72px;border-radius:50%;border:2px solid var(--gold);background:url(img/victor-car.jpg) 76% 16%/330% auto no-repeat}
+label{display:block;margin:12px 0 4px;font-size:14px;color:var(--mute)}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #2a3454;background:#0e1424;color:var(--text);font-size:16px}
+.est{margin:16px 0;padding:14px;border-radius:10px;background:#0e1424;border:1px dashed var(--gold);font-weight:600}
+.err{color:#ff8a8a;margin-top:10px;min-height:1.2em}
+footer{padding:24px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid #1f2740}
+.wa{position:fixed;right:16px;bottom:16px;z-index:10;background:#25d366;color:#06361b;padding:12px 18px;border-radius:999px;font-weight:700;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.45)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">ELAN DRIVE</div></div></header>
+<main class="wrap">
+<div class="hero">
+<figure>
+<img src="img/victor-car.jpg" width="800" height="1067" alt="Victor Ose, your Elan Drive driver, standing beside his Honda Element, Lagos plate EPE-460FZ" fetchpriority="high">
+<figcaption>Victor Ose &middot; Your driver</figcaption>
+</figure>
+<h1>Airport transfers and chauffeur hours across <em>Lagos, Abeokuta and Ibadan.</em></h1>
+<p>Spacious ride for luggage, families and groups. One driver, one standard: on time, clean and respectful.</p>
+<a class="btn" href="#book">Book now</a>
+<ul class="trust">
+<li>Real driver, real car</li>
+<li>Plate EPE-460FZ</li>
+<li>Price shown before you book</li>
+</ul>
+</div>
+
+<section>
+<h2>Services</h2>
+<div class="card"><h3>Airport pickup and drop-off</h3><p>Lagos airport (MMIA) to and from Ikeja, Lekki, the rest of Lagos, Abeokuta and Ibadan. Flight number tracked so you are never left waiting.</p></div>
+<div class="card"><h3>Hourly chauffeur</h3><p>A driver and car at your disposal by the hour: meetings, events, errands and shopping runs.</p></div>
+</section>
+
+<section>
+<h2>Your driver</h2>
+<div class="card driver">
+<div class="av" role="img" aria-label="Victor Ose"></div>
+<div><h3>Victor Ose</h3><p>I drive every trip myself. Spacious SUV with leather seats, sunroof and large luggage space. Questions before you book? Message me on WhatsApp.</p></div>
+</div>
+</section>
+
+<section id="book">
+<h2>Book and get a price</h2>
+<form id="f" novalidate>
+<label for="service">Service</label>
+<select id="service">
+<option value="airport-pickup">Airport pickup</option>
+<option value="airport-dropoff">Airport drop-off</option>
+<option value="hourly">Hourly chauffeur</option>
+</select>
+<label for="area">Area</label>
+<select id="area"><option>Ikeja</option><option>Lekki</option><option>Other Lagos</option><option>Abeokuta</option><option>Ibadan</option></select>
+<div id="hrsBox" hidden>
+<label for="hours">Hours</label>
+<input id="hours" type="number" min="1" max="12" value="3">
+</div>
+<label for="date">Date</label><input id="date" type="date">
+<label for="time">Time</label><input id="time" type="time">
+<label for="pickup">Pickup address</label><input id="pickup" maxlength="120" autocomplete="off">
+<label for="drop">Drop-off address</label><input id="drop" maxlength="120" autocomplete="off">
+<div id="flBox"><label for="flight">Flight number (optional)</label><input id="flight" maxlength="12"></div>
+<label for="pax">Passengers (1 to 4)</label><input id="pax" type="number" min="1" max="4" value="1">
+<label for="name">Your name</label><input id="name" maxlength="60" autocomplete="name">
+<label for="phone">Your phone</label><input id="phone" type="tel" maxlength="20" autocomplete="tel">
+<div class="est" id="est"></div>
+<button class="btn" type="submit">Send booking on WhatsApp</button>
+<div class="err" id="err" role="alert"></div>
+</form>
+</section>
+</main>
+<footer><div class="wrap">Elan Drive, Lagos &middot; WhatsApp 0812 729 7983. Prices are estimates until confirmed on WhatsApp. Extra waiting time and tolls may apply.</div></footer>
+<a class="wa" href="https://wa.me/2348127297983?text=Hello%20Elan%20Drive%2C%20I%20would%20like%20to%20book." aria-label="Chat on WhatsApp">Chat on WhatsApp</a>
+
+<script>
+var WA = "2348127297983";
+// EDIT PRICES HERE (naira). Airport price depends on area; hourly has a minimum.
+var PRICES = { airport: { Ikeja: 20000, Lekki: 45000 }, hourly: { rate: 12000, minHours: 3 } };
+
+var $ = function (id) { return document.getElementById(id); };
+var naira = function (n) { return "\u20A6" + n.toLocaleString("en-NG"); };
+
+function estimate() {
+  var s = $("service").value;
+  if (s === "hourly") {
+    var h = Math.max(parseInt($("hours").value, 10) || 0, PRICES.hourly.minHours);
+    return PRICES.hourly.rate * h;
+  }
+  var p = PRICES.airport[$("area").value];
+  return typeof p === "number" ? p : null;
+}
+
+function refresh() {
+  var hourly = $("service").value === "hourly";
+  $("hrsBox").hidden = !hourly;
+  $("flBox").hidden = hourly;
+  var note = hourly ? " (minimum " + PRICES.hourly.minHours + " hours)" : "";
+  var e = estimate();
+  $("est").textContent = e === null ? "Long-distance or other area: I will send a fixed price on WhatsApp." : "Estimated price: " + naira(e) + note;
+}
+
+["service", "area", "hours"].forEach(function (id) { $(id).addEventListener("input", refresh); });
+
+var today = new Date();
+today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+$("date").min = today.toISOString().slice(0, 10);
+refresh();
+
+var label = { "airport-pickup": "Airport pickup", "airport-dropoff": "Airport drop-off", "hourly": "Hourly chauffeur" };
+
+$("f").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var v = {
+    name: $("name").value.trim(), phone: $("phone").value.trim(),
+    pickup: $("pickup").value.trim(), drop: $("drop").value.trim(),
+    date: $("date").value, time: $("time").value,
+    pax: parseInt($("pax").value, 10), flight: $("flight").value.trim()
+  };
+  var msg = "";
+  if (v.name.length < 2) msg = "Enter your name.";
+  else if (!/^[0-9+\s-]{7,20}$/.test(v.phone)) msg = "Enter a valid phone number.";
+  else if (!v.date || !v.time) msg = "Choose a date and time.";
+  else if (v.date < $("date").min) msg = "Date cannot be in the past.";
+  else if (v.pickup.length < 3 || v.drop.length < 3) msg = "Enter pickup and drop-off addresses.";
+  else if (!(v.pax >= 1 && v.pax <= 4)) msg = "Passengers must be 1 to 4.";
+  $("err").textContent = msg;
+  if (msg) return;
+
+  var s = $("service").value;
+  var lines = [
+    "Hello Elan Drive, I would like to book:",
+    "Service: " + label[s],
+    "Area: " + $("area").value,
+    "Date: " + v.date + " at " + v.time,
+    "Pickup: " + v.pickup,
+    "Drop-off: " + v.drop,
+    "Passengers: " + v.pax
+  ];
+  if (s === "hourly") lines.push("Hours: " + Math.max(parseInt($("hours").value, 10) || 0, PRICES.hourly.minHours));
+  if (v.flight && s !== "hourly") lines.push("Flight: " + v.flight);
+  lines.push(estimate() === null ? "Estimate: price requested" : "Estimate: " + naira(estimate()));
+  lines.push("Name: " + v.name, "Phone: " + v.phone);
+  window.location.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(lines.join("\n"));
+});
+</script>
+</body>
+</html>
